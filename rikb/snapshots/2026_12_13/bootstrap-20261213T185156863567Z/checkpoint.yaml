@@ -1,0 +1,43 @@
+---
+execution_id: bootstrap-20261213T185156863567Z
+source_commit: 273316a506ac6ac13d2e16f6a82122291dee8406
+recorded_at: '2026-12-13T18:51:56Z'
+knowledge_artifacts:
+  - README.md
+  - entities/components.yaml
+  - entities/repository.yaml
+  - evidence/assumptions.yaml
+  - evidence/claims.yaml
+  - evidence/conflicts.yaml
+  - evidence/lineage.yaml
+  - evidence/observations.yaml
+  - evidence/sources.yaml
+  - evidence/unknowns.yaml
+  - evidence/verifications.yaml
+  - findings/evidence.yaml
+  - findings/findings.yaml
+  - findings/risks.yaml
+  - findings/strengths.yaml
+  - graphs/relationships.yaml
+  - index.yaml
+  - inventory/directories.yaml
+  - inventory/files.yaml
+  - manifest.yaml
+  - metrics/health.yaml
+  - metrics/history.yaml
+  - ontology/architecture.yaml
+  - remediation/backlog.yaml
+  - remediation/next-actions.yaml
+  - reports/engineering-dashboard.md
+  - reports/executive-summary.md
+  - reports/repository-intelligence.md
+  - snapshots/2026_12_13/bootstrap-20261213T185156863567Z/checkpoint.yaml
+  - validation.yaml
+limits:
+  - Source evidence is tied to the recorded Git revision. Runtime behavior, deployments,
+    authorization and test outcomes require separate verification.
+  - The inventory samples conventional engineering files. It excludes dependency caches,
+    private records, credentials, state, binaries, submodule contents and uncommitted files.
+source_inventory_sha256: 1d209e3d10ce0040c5f7a0d4b2a44a9e386b92fa3c70ec63a22cb27c49d6c798
+installation_record_sha256: 19256857234c320d7e398008b10b28a0b10168878ba6f2019268f7bcadbfb6ca
+validation: validation.yaml

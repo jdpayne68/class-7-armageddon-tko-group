@@ -1,0 +1,49 @@
+---
+sources:
+  - id: SRC-001
+    type: git_metadata
+    version_or_commit: 273316a506ac6ac13d2e16f6a82122291dee8406
+    related_evidence:
+      - EVID-001
+  - id: SRC-002
+    type: infrastructure
+    version_or_commit: 273316a506ac6ac13d2e16f6a82122291dee8406
+    related_evidence:
+      - EVID-002
+    repo_relative_path: kirk-alton/lab_1a/terraform/outputs.tf
+    git_blob: 46737d159ab93739b1c72c77c321eb82cc7f1e4d
+  - id: SRC-003
+    type: infrastructure
+    version_or_commit: 273316a506ac6ac13d2e16f6a82122291dee8406
+    related_evidence:
+      - EVID-003
+    repo_relative_path: kirk-alton/lab_1a/terraform/variables.tf
+    git_blob: 99704acd32dc9ea51e3f24afc189ca089d18a80a
+  - id: SRC-004
+    type: infrastructure
+    version_or_commit: 273316a506ac6ac13d2e16f6a82122291dee8406
+    related_evidence:
+      - EVID-004
+    repo_relative_path: kirk-alton/lab_3/terraform/edge/edge_deploy/main.tf
+    git_blob: ab072393e0638464958e04726179d64090406479
+  - id: SRC-005
+    type: infrastructure
+    version_or_commit: 273316a506ac6ac13d2e16f6a82122291dee8406
+    related_evidence:
+      - EVID-005
+    repo_relative_path: kirk-alton/lab_3/terraform/edge/edge_deploy/providers.tf
+    git_blob: d5a068a286283089d8f314cafb1ade15a3f59542
+  - id: SRC-006
+    type: subproject_docs
+    version_or_commit: 273316a506ac6ac13d2e16f6a82122291dee8406
+    related_evidence:
+      - EVID-006
+    repo_relative_path: kirk-alton/README.md
+    git_blob: 85f643de8678230e82c02273f6fa7ab94c9d0019
+  - id: SRC-007
+    type: subproject_docs
+    version_or_commit: 273316a506ac6ac13d2e16f6a82122291dee8406
+    related_evidence:
+      - EVID-007
+    repo_relative_path: kirk-alton/lab_2/terraform/README.md
+    git_blob: 2f4cfe97e8754e88c15c28b33748fb7349c784b8

@@ -1,0 +1,26 @@
+---
+id: REPO-001
+type: repository
+name: class-7-armageddon-tko-group
+purpose: The README introduction mentions labs, Terraform.
+repository_type:
+  - infrastructure as code
+languages_by_file_extension:
+  Terraform: 442
+  Markdown: 12
+  Python: 6
+  Shell: 3
+source_commit: 273316a506ac6ac13d2e16f6a82122291dee8406
+confidence: High for source presence
+evidence:
+  - EVID-001
+  - EVID-002
+  - EVID-003
+  - EVID-004
+  - EVID-005
+  - EVID-006
+  - EVID-007
+unverified:
+  - Runtime configuration
+  - Deployed services
+  - Operational maturity
