@@ -1,0 +1,42 @@
+---
+execution_id: refresh-20261218T151416Z
+predecessor: refresh-20261218T150117Z
+source_commit: 2d24137b570c8b42484402ee86df983f5a095ce1
+recorded_at: '2026-12-18T15:15:33Z'
+branch_retirement:
+  retired: kirkalton
+  retained: kirk-alton
+  observed_at: '2026-12-18T15:14:16Z'
+  former_local_tip: d527b5094c0772968498e47cbbf07c9125456211
+  former_remote_tip: c6c4ddabcac53d5c780735ccb63a9de42e19d58d
+  evidence: EVID-009
+  verification: VERIF-010
+personal_baseline: 273316a506ac6ac13d2e16f6a82122291dee8406
+group_baseline: 425786bfd159847130967a4bfad4e1141f783811
+knowledge_artifacts:
+  - evidence/claims.yaml
+  - evidence/lineage.yaml
+  - evidence/observations.yaml
+  - evidence/sources.yaml
+  - evidence/verifications.yaml
+  - index.yaml
+  - manifest.yaml
+  - metrics/history.yaml
+  - reports/executive-summary.md
+  - reports/repository-intelligence.md
+  - snapshots/2026_12_18/refresh-20261218T151416Z/checkpoint.yaml
+  - validation.yaml
+validation: validation.yaml
+checks:
+  personal_links_verified: 6
+  group_links_verified: 6
+  health: passed with existing yamllint warnings
+  paths: passed
+  retrieval_policy: passed
+limits:
+  - Branch and worktree observations apply only at the recorded time.
+  - Git sources do not establish deployment or runtime status.
+source_inventory_sha256: >-
+  7028af906e1b5be7f76277a88c815d58a1060a3bbbd2bb3870a82b7c599767a4
+installation_record_sha256: >-
+  3d684f5467a4e71664d621084c029316d07d32758f5da7b7990fdee53419f3c0

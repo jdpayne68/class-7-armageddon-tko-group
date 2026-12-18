@@ -50,3 +50,12 @@ observations:
       references for Labs 1, 2 and 3A and the group design notes.
     observed_at: '2026-12-18T15:01:17Z'
     confidence: High
+  - id: EVID-009
+    type: git_metadata
+    source_id: SRC-009
+    quote_or_summary: >-
+      Local and GitHub branch lists both contained kirk-alton at 2d24137
+      and neither contained kirkalton. Only the kirk-alton worktree
+      remained. The group baseline was still available on main at 425786b.
+    observed_at: '2026-12-18T15:14:16Z'
+    confidence: High

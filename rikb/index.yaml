@@ -498,15 +498,15 @@ artifacts:
     retrieval:
       default_retrieval: false
   - path: tools/rikb_health_check.py
-    artifact_type: framework
+    artifact_type: tool
     retrieval:
       default_retrieval: false
   - path: tools/rikb_validate_paths.py
-    artifact_type: framework
+    artifact_type: tool
     retrieval:
       default_retrieval: false
   - path: tools/rikb_validate_retrieval_policy.py
-    artifact_type: framework
+    artifact_type: tool
     retrieval:
       default_retrieval: false
   - path: validation.yaml
@@ -571,6 +571,11 @@ artifacts:
       default_retrieval: false
   - path: snapshots/2026_12_18/refresh-20261218T150117Z/checkpoint.yaml
     artifact_type: snapshot
+    retrieval:
+      default_retrieval: false
+  - path: snapshots/2026_12_18/refresh-20261218T151416Z/checkpoint.yaml
+    artifact_type: snapshot
+    purpose: Verify the source map after the retirement of kirkalton
     retrieval:
       default_retrieval: false
 unresolved_references: []

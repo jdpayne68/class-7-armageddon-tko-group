@@ -10,3 +10,8 @@ events:
     source_commit: 538ec2363b08f993425e7b5528ae596d104c80b3
     snapshot: snapshots/2026_12_18/refresh-20261218T150117Z/checkpoint.yaml
     event: Preserve the group map alongside the personal lab inventory
+  - execution_id: refresh-20261218T151416Z
+    date: '2026-12-18T15:15:33Z'
+    source_commit: 2d24137b570c8b42484402ee86df983f5a095ce1
+    snapshot: snapshots/2026_12_18/refresh-20261218T151416Z/checkpoint.yaml
+    event: Verify both source maps after retiring kirkalton

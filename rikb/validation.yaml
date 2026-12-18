@@ -1,7 +1,7 @@
 ---
 schema: rikb-validation.v1
 status: current
-execution_id: refresh-20261218T150117Z
+execution_id: refresh-20261218T151416Z
 latest_checks:
   - tool: tools/rikb_health_check.py
     exit_code: 0
@@ -20,5 +20,9 @@ latest_checks:
     result: passed
     personal_files: 6
     group_files: 6
+  - check: Local and GitHub branch retirement and worktree inventory
+    result: passed
+    observed_at: '2026-12-18T15:14:16Z'
+    evidence: EVID-009
 unresolved_references: []
 scope: Static repository checks only. No workloads were run.

@@ -5,24 +5,24 @@ repository:
   name: class-7-armageddon-tko-group
   repo_root_anchor: ${runtime:repo_root}
   branch: kirk-alton
-  commit: 538ec2363b08f993425e7b5528ae596d104c80b3
+  commit: 2d24137b570c8b42484402ee86df983f5a095ce1
   retrieval_policy: retrieval-policy.yaml
   path_policy: path-policy.yaml
 analysis:
-  execution_id: refresh-20261218T150117Z
+  execution_id: refresh-20261218T151416Z
   execution_mode: refresh
-  analysis_date: '2026-12-18T15:01:17Z'
+  analysis_date: '2026-12-18T15:15:33Z'
   ontology_version: '1.0'
   agent: Codex
   scope: >-
-    Reconcile group references, personal source identities and installed
-    RIKB files. Personal inventory counts remain tied to 273316a.
+    Verify the retained lab map and the group permalinks after branch
+    retirement. Inventory counts refer to their original baselines.
 statistics:
   entities: 7
   findings: 1
   risks: 0
   remediations: 1
-  evidence_items: 8
+  evidence_items: 9
 generated_artifacts:
   - path: README.md
     type: README
@@ -249,11 +249,11 @@ generated_artifacts:
   - path: snapshots/2026_12_13/bootstrap-20261213T185156863567Z/checkpoint.yaml
     type: snapshot
   - path: tools/rikb_health_check.py
-    type: framework
+    type: tool
   - path: tools/rikb_validate_paths.py
-    type: framework
+    type: tool
   - path: tools/rikb_validate_retrieval_policy.py
-    type: framework
+    type: tool
   - path: validation.yaml
     type: validation
   - path: framework/repository-structure.md
@@ -286,6 +286,8 @@ generated_artifacts:
     type: framework
   - path: snapshots/2026_12_18/refresh-20261218T150117Z/checkpoint.yaml
     type: snapshot
+  - path: snapshots/2026_12_18/refresh-20261218T151416Z/checkpoint.yaml
+    type: snapshot
 analysis_history:
   - execution_id: bootstrap-20261213T185156863567Z
     date: '2026-12-13T18:51:56Z'
@@ -295,4 +297,8 @@ analysis_history:
     date: '2026-12-18T15:01:17Z'
     commit: 538ec2363b08f993425e7b5528ae596d104c80b3
     summary: Preserve the group map alongside the personal lab inventory
-last_updated: '2026-12-18T15:01:17Z'
+  - execution_id: refresh-20261218T151416Z
+    date: '2026-12-18T15:15:33Z'
+    commit: 2d24137b570c8b42484402ee86df983f5a095ce1
+    summary: Verify both source maps after retiring kirkalton
+last_updated: '2026-12-18T15:15:33Z'

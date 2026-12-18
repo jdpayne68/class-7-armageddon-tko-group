@@ -65,3 +65,16 @@ sources:
         git_blob: e1fc5c4a243b336e68a5651ae066ab3b4239200b
       - git_path: Armageddon Notes/00-Armageddon-Notes-Main.md
         git_blob: 5e41d0afec880def41991f9290e071fbf4330fd9
+  - id: SRC-009
+    type: git_metadata
+    observed_at: '2026-12-18T15:14:16Z'
+    version_or_commit: 2d24137b570c8b42484402ee86df983f5a095ce1
+    authority_scope:
+      - Local branch and worktree inventory
+      - GitHub branch references for the group repository
+    retired_branch: kirkalton
+    former_local_tip: d527b5094c0772968498e47cbbf07c9125456211
+    former_remote_tip: c6c4ddabcac53d5c780735ccb63a9de42e19d58d
+    related_evidence:
+      - EVID-009
+    limitations: Branch references can change after inspection.

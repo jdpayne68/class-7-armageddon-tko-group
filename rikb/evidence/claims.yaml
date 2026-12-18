@@ -128,3 +128,21 @@ claims:
     temporal:
       observed_at: '2026-12-18T15:01:17Z'
       valid_for_source_commit: 425786bfd159847130967a4bfad4e1141f783811
+  - id: CLAIM-010
+    statement: >-
+      After the retirement of kirkalton, the source map on kirk-alton
+      retained all six personal and six group references.
+    claim_type: documentation
+    state: observed
+    source_ids:
+      - SRC-008
+      - SRC-009
+    evidence_ids:
+      - EVID-008
+      - EVID-009
+    verification_ids:
+      - VERIF-010
+    confidence: High
+    temporal:
+      observed_at: '2026-12-18T15:14:16Z'
+      valid_for_source_commit: 2d24137b570c8b42484402ee86df983f5a095ce1

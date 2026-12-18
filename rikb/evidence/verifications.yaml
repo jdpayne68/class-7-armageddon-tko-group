@@ -83,3 +83,16 @@ verifications:
     result: passed
     verified_at: '2026-12-18T15:01:17Z'
     limitations: Historical source inventory only. Runtime is unverified.
+  - id: VERIF-010
+    claim_id: CLAIM-010
+    strategy: structural
+    method: >-
+      Compare git for-each-ref and git worktree list with git ls-remote
+      after retirement. Resolve the six personal links at 2d24137 and
+      the six group permalinks at 425786b against their recorded Git blobs.
+    inputs:
+      - EVID-008
+      - EVID-009
+    result: passed
+    verified_at: '2026-12-18T15:15:33Z'
+    limitations: Branch presence is a point-in-time observation.
