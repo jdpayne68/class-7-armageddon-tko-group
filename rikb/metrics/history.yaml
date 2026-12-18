@@ -5,3 +5,8 @@ events:
     source_commit: 273316a506ac6ac13d2e16f6a82122291dee8406
     snapshot: snapshots/2026_12_13/bootstrap-20261213T185156863567Z/checkpoint.yaml
     event: Initial local repository knowledge baseline
+  - execution_id: refresh-20261218T150117Z
+    date: '2026-12-18T15:01:17Z'
+    source_commit: 538ec2363b08f993425e7b5528ae596d104c80b3
+    snapshot: snapshots/2026_12_18/refresh-20261218T150117Z/checkpoint.yaml
+    event: Preserve the group map alongside the personal lab inventory

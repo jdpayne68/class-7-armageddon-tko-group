@@ -1,4 +1,6 @@
 ---
-execution_id: bootstrap-20261213T185156863567Z
-predecessor: null
-source_commit: 273316a506ac6ac13d2e16f6a82122291dee8406
+execution_id: refresh-20261218T150117Z
+predecessor: bootstrap-20261213T185156863567Z
+source_commit: 538ec2363b08f993425e7b5528ae596d104c80b3
+group_baseline: 425786bfd159847130967a4bfad4e1141f783811
+group_inventory_commit: 0c2aa041507bb7ab275e9c44d613901d6cdcc57d

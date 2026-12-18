@@ -513,4 +513,64 @@ artifacts:
     artifact_type: validation
     retrieval:
       default_retrieval: true
+  - path: framework/repository-structure.md
+    artifact_type: framework
+    retrieval:
+      default_retrieval: false
+  - path: framework/schemas/vault-private.schema.yaml
+    artifact_type: framework
+    retrieval:
+      default_retrieval: false
+  - path: framework/schemas/vault-public.schema.yaml
+    artifact_type: framework
+    retrieval:
+      default_retrieval: false
+  - path: framework/skills/adapters/rikb-upgrade/README.md
+    artifact_type: framework
+    retrieval:
+      default_retrieval: false
+  - path: framework/skills/adapters/rikb-upgrade/SKILL.md
+    artifact_type: framework
+    retrieval:
+      default_retrieval: false
+  - path: framework/skills/adapters/rikb-upgrade/upgrade.py
+    artifact_type: framework
+    retrieval:
+      default_retrieval: false
+  - path: framework/skills/adapters/vault-review/README.md
+    artifact_type: framework
+    retrieval:
+      default_retrieval: false
+  - path: framework/skills/adapters/vault-review/SKILL.md
+    artifact_type: framework
+    retrieval:
+      default_retrieval: false
+  - path: framework/skills/adapters/vault-sanitize/README.md
+    artifact_type: framework
+    retrieval:
+      default_retrieval: false
+  - path: framework/skills/adapters/vault-sanitize/SKILL.md
+    artifact_type: framework
+    retrieval:
+      default_retrieval: false
+  - path: framework/tools/rikb_vault.py
+    artifact_type: framework
+    retrieval:
+      default_retrieval: false
+  - path: schemas/vault-private.schema.yaml
+    artifact_type: framework
+    retrieval:
+      default_retrieval: false
+  - path: schemas/vault-public.schema.yaml
+    artifact_type: framework
+    retrieval:
+      default_retrieval: false
+  - path: tools/rikb_vault.py
+    artifact_type: framework
+    retrieval:
+      default_retrieval: false
+  - path: snapshots/2026_12_18/refresh-20261218T150117Z/checkpoint.yaml
+    artifact_type: snapshot
+    retrieval:
+      default_retrieval: false
 unresolved_references: []

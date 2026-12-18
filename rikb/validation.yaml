@@ -1,7 +1,7 @@
 ---
 schema: rikb-validation.v1
 status: current
-execution_id: bootstrap-20261213T185156863567Z
+execution_id: refresh-20261218T150117Z
 latest_checks:
   - tool: tools/rikb_health_check.py
     exit_code: 0
@@ -13,10 +13,12 @@ latest_checks:
   - tool: tools/rikb_validate_retrieval_policy.py
     exit_code: 0
     warnings: []
-  - check: Referenced source IDs and installed SHA-256 fingerprints
+  - check: Installed SHA-256 fingerprints and host integration
     result: passed
-    managed_file_count: 106
-    defined_ids: 45
+    managed_file_count: 128
+  - check: Git blob identities for both maps and evidence references
+    result: passed
+    personal_files: 6
+    group_files: 6
 unresolved_references: []
-scope: Static project knowledge and installed framework. Application and cloud workloads
-  were not run.
+scope: Static repository checks only. No workloads were run.

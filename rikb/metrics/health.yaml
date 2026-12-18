@@ -1,6 +1,11 @@
 ---
-source_scope: Committed tree
+source_scope: Personal lab baseline
+source_commit: 273316a506ac6ac13d2e16f6a82122291dee8406
 selected_files: 6
 tracked_regular_files: 702
 operational_maturity: unassessed
 test_execution: outside baseline scope
+group_baseline:
+  source_commit: 425786bfd159847130967a4bfad4e1141f783811
+  selected_files: 6
+  tracked_files: 162

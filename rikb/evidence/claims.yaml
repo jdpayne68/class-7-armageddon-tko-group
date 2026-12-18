@@ -112,3 +112,19 @@ claims:
     temporal:
       observed_at: '2026-12-13T18:51:56Z'
       valid_for_source_commit: 273316a506ac6ac13d2e16f6a82122291dee8406
+  - id: CLAIM-009
+    statement: >-
+      All six references from the original group map resolve at the
+      group main revision used to create kirkalton.
+    claim_type: documentation
+    state: observed
+    source_ids:
+      - SRC-008
+    evidence_ids:
+      - EVID-008
+    verification_ids:
+      - VERIF-009
+    confidence: High
+    temporal:
+      observed_at: '2026-12-18T15:01:17Z'
+      valid_for_source_commit: 425786bfd159847130967a4bfad4e1141f783811

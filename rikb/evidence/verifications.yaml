@@ -72,3 +72,14 @@ verifications:
     result: passed
     verified_at: '2026-12-13T18:51:56Z'
     limitations: Describes the source revision only.
+  - id: VERIF-009
+    claim_id: CLAIM-009
+    strategy: structural
+    method: >-
+      Count tracked files and resolve each path in the group report
+      to a Git blob at the recorded group revision.
+    inputs:
+      - EVID-008
+    result: passed
+    verified_at: '2026-12-18T15:01:17Z'
+    limitations: Historical source inventory only. Runtime is unverified.

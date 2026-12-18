@@ -2,7 +2,12 @@
 findings:
   - id: FIND-001
     dimension: Discoverability
-    observation: The source revision does not contain a conventional root README.
+    observation: The personal baseline lacked a conventional root README.
+    valid_for_source_commit: 273316a506ac6ac13d2e16f6a82122291dee8406
+    follow_up:
+      source_commit: 538ec2363b08f993425e7b5528ae596d104c80b3
+      git_blob: f0f5736cfcf120332e9b9a79f0b2aca90c10b4a1
+      observation: The root README now uses the placeholder title Project Name.
     interpretation: The starter README needs project-specific orientation.
     evidence:
       - EVID-001

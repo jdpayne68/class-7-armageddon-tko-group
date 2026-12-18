@@ -47,3 +47,21 @@ sources:
       - EVID-007
     repo_relative_path: kirk-alton/lab_2/terraform/README.md
     git_blob: 2f4cfe97e8754e88c15c28b33748fb7349c784b8
+  - id: SRC-008
+    type: git_metadata
+    version_or_commit: 425786bfd159847130967a4bfad4e1141f783811
+    related_evidence:
+      - EVID-008
+    historical_files:
+      - git_path: Lab1/Lab1a/READ ME.md
+        git_blob: 4aed35102656a4aad8f22839c29572c4b59547e8
+      - git_path: Lab1/Lab1c/00_providers.tf
+        git_blob: e62dfb71eacc6616627f3adb7a98a8ee703aff36
+      - git_path: Lab2/README.md
+        git_blob: 17224bbefca2fcef67ff997380ac2a2a18b940c0
+      - git_path: Lab2/lab2_alb.tf
+        git_blob: 6a651836253a7be05b6570bac2f5c42c1426ef60
+      - git_path: Lab3A/lab-3-deliverables/LAB 3A - COMPLETION SUMMARY.md
+        git_blob: e1fc5c4a243b336e68a5651ae066ab3b4239200b
+      - git_path: Armageddon Notes/00-Armageddon-Notes-Main.md
+        git_blob: 5e41d0afec880def41991f9290e071fbf4330fd9

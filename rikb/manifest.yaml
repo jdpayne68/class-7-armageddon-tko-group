@@ -5,22 +5,24 @@ repository:
   name: class-7-armageddon-tko-group
   repo_root_anchor: ${runtime:repo_root}
   branch: kirk-alton
-  commit: 273316a506ac6ac13d2e16f6a82122291dee8406
+  commit: 538ec2363b08f993425e7b5528ae596d104c80b3
   retrieval_policy: retrieval-policy.yaml
   path_policy: path-policy.yaml
 analysis:
-  execution_id: bootstrap-20261213T185156863567Z
-  execution_mode: bootstrap
-  analysis_date: '2026-12-13T18:51:56Z'
+  execution_id: refresh-20261218T150117Z
+  execution_mode: refresh
+  analysis_date: '2026-12-18T15:01:17Z'
   ontology_version: '1.0'
   agent: Codex
-  scope: Representative static analysis of committed sources and installed framework inventory
+  scope: >-
+    Reconcile group references, personal source identities and installed
+    RIKB files. Personal inventory counts remain tied to 273316a.
 statistics:
   entities: 7
   findings: 1
   risks: 0
   remediations: 1
-  evidence_items: 7
+  evidence_items: 8
 generated_artifacts:
   - path: README.md
     type: README
@@ -254,9 +256,43 @@ generated_artifacts:
     type: framework
   - path: validation.yaml
     type: validation
+  - path: framework/repository-structure.md
+    type: framework
+  - path: framework/schemas/vault-private.schema.yaml
+    type: framework
+  - path: framework/schemas/vault-public.schema.yaml
+    type: framework
+  - path: framework/skills/adapters/rikb-upgrade/README.md
+    type: framework
+  - path: framework/skills/adapters/rikb-upgrade/SKILL.md
+    type: framework
+  - path: framework/skills/adapters/rikb-upgrade/upgrade.py
+    type: framework
+  - path: framework/skills/adapters/vault-review/README.md
+    type: framework
+  - path: framework/skills/adapters/vault-review/SKILL.md
+    type: framework
+  - path: framework/skills/adapters/vault-sanitize/README.md
+    type: framework
+  - path: framework/skills/adapters/vault-sanitize/SKILL.md
+    type: framework
+  - path: framework/tools/rikb_vault.py
+    type: framework
+  - path: schemas/vault-private.schema.yaml
+    type: framework
+  - path: schemas/vault-public.schema.yaml
+    type: framework
+  - path: tools/rikb_vault.py
+    type: framework
+  - path: snapshots/2026_12_18/refresh-20261218T150117Z/checkpoint.yaml
+    type: snapshot
 analysis_history:
   - execution_id: bootstrap-20261213T185156863567Z
     date: '2026-12-13T18:51:56Z'
     commit: 273316a506ac6ac13d2e16f6a82122291dee8406
     summary: Initial source and framework baseline
-last_updated: '2026-12-13T18:51:56Z'
+  - execution_id: refresh-20261218T150117Z
+    date: '2026-12-18T15:01:17Z'
+    commit: 538ec2363b08f993425e7b5528ae596d104c80b3
+    summary: Preserve the group map alongside the personal lab inventory
+last_updated: '2026-12-18T15:01:17Z'

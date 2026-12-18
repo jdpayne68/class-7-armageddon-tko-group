@@ -42,3 +42,11 @@ observations:
     quote_or_summary: Subproject README is present at the cited revision.
     observed_at: '2026-12-13T18:51:56Z'
     confidence: High
+  - id: EVID-008
+    type: git_metadata
+    source_id: SRC-008
+    quote_or_summary: >-
+      The group submission contains 162 tracked files, including the six
+      references for Labs 1, 2 and 3A and the group design notes.
+    observed_at: '2026-12-18T15:01:17Z'
+    confidence: High
